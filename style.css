@@ -260,3 +260,12 @@ video{filter:grayscale(1);transition:filter .4s}video.tocando{filter:none}
 @media(max-width:560px){.hero-foto.hero-livro{max-width:210px;padding-top:34px;margin-top:0}.hero-livro + .hero-compra{margin-top:16px}.hero-compra .lead{font-size:1rem;margin-bottom:16px}}
 .topo{flex-wrap:wrap}.rascunho{width:100%;flex-basis:100%;margin:0;padding:5px 12px;text-align:center;font:500 .68rem/1.4 var(--texto);letter-spacing:.08em;text-transform:uppercase;background:#fff;color:#000}
 .hero{padding-top:134px}@media(max-width:900px){.hero{padding-top:116px}}
+
+/* faixa do título do tamanho do texto */
+.hero-titulo{container-type:inline-size;width:100%}
+.hero h1{line-height:1.02}
+.hero h1 em{display:inline;transform:none;margin:0;padding:0 .14em;line-height:1.16;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+@media(min-width:901px){
+  .hero h1{font-size:min(4.6rem,10.2cqw)}
+  .hero h1 em{display:inline-block;white-space:nowrap;line-height:1;padding:.06em .14em .08em;margin-top:.14em;transform:rotate(-1.5deg)}
+}
